@@ -2,6 +2,8 @@
 
 # Lux Network Genesis Configurations
 
+[![Open in Hanzo](https://hanzo.app/badges/open-in-hanzo.svg)](https://hanzo.app/dev/open?repo=github.com/luxfi/genesis&ref=main&action=open) [![Edit with Hanzo](https://hanzo.app/badges/edit-with-hanzo.svg)](https://hanzo.app/dev/open?repo=github.com/luxfi/genesis&ref=main&action=edit) [![Deploy with Hanzo](https://hanzo.app/badges/deploy-with-hanzo.svg)](https://hanzo.app/dev/open?repo=github.com/luxfi/genesis&ref=main&action=deploy)
+
 This repository contains the canonical genesis configurations for all Lux networks.
 
 ## Directory Structure
