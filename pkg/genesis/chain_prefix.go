@@ -3,7 +3,7 @@
 
 package genesis
 
-import "github.com/luxfi/address"
+import "lux.network/address"
 
 // ChainPrefix is the bech32 chain prefix that prefixes the HRP-encoded
 // portion of a chain-scoped address. P-Chain UTXOs use "P", X-Chain UTXOs
@@ -26,7 +26,7 @@ const (
 // Format builds a chain-scoped bech32 address of the form
 // "<prefix>-<hrp>1<data><checksum>". The bech32 checksum is computed
 // over the HRP and address bytes only — the chain prefix is a textual
-// tag joined with "-" after encoding (see luxfi/address.Format).
+// tag joined with "-" after encoding (see lux.network/address.Format).
 func (cp ChainPrefix) Format(hrp string, addr []byte) (string, error) {
 	return address.Format(string(cp), hrp, addr)
 }

@@ -1,16 +1,16 @@
-module github.com/luxfi/genesis/pkg/genesis/security
+module lux.network/genesis/pkg/genesis/security
 
 go 1.26.8
 
-// Security tier — uses luxfi/consensus for ChainSecurityProfile
+// Security tier — uses lux.network/consensus for ChainSecurityProfile
 // verification. Kept SEPARATE so downstream consumers that only
-// need genesis data types don't pull luxfi/consensus + its
+// need genesis data types don't pull lux.network/consensus + its
 // post-quantum threshold deps.
 
 
 require (
-	github.com/luxfi/consensus v1.25.1
-	github.com/luxfi/genesis v0.0.0-00010101000000-000000000000
+	lux.network/consensus v1.36.96
+	lux.network/genesis v1.16.26
 )
 
 require (
@@ -19,25 +19,25 @@ require (
 	github.com/decred/dcrd/dcrec/secp256k1/v4 v4.4.1 // indirect
 	github.com/gorilla/rpc v1.2.1 // indirect
 	github.com/holiman/uint256 v1.3.2 // indirect
-	github.com/luxfi/accel v1.1.8 // indirect
-	github.com/luxfi/address v1.0.1 // indirect
-	github.com/luxfi/cache v1.2.1 // indirect
-	github.com/luxfi/codec v1.1.4 // indirect
-	github.com/luxfi/constants v1.5.7 // indirect
-	github.com/luxfi/container v0.0.4 // indirect
-	github.com/luxfi/crypto v1.19.15 // indirect
-	github.com/luxfi/geth v1.16.98 // indirect
-	github.com/luxfi/go-bip32 v1.0.2 // indirect
-	github.com/luxfi/go-bip39 v1.1.2 // indirect
-	github.com/luxfi/ids v1.2.10 // indirect
-	github.com/luxfi/log v1.4.1 // indirect
-	github.com/luxfi/math v1.4.1 // indirect
-	github.com/luxfi/math/big v0.1.0 // indirect
-	github.com/luxfi/metric v1.5.5 // indirect
-	github.com/luxfi/mock v0.1.1 // indirect
-	github.com/luxfi/rpc v1.0.2 // indirect
-	github.com/luxfi/sampler v1.0.0 // indirect
-	github.com/luxfi/tls v1.0.3 // indirect
+	lux.network/accel v1.3.4 // indirect
+	lux.network/address v1.1.3 // indirect
+	lux.network/cache v1.3.6 // indirect
+	lux.network/codec v1.2.3 // indirect
+	lux.network/constants v1.6.6 // indirect
+	lux.network/container v0.2.6 // indirect
+	lux.network/crypto v1.20.14 // indirect
+	lux.network/geth v1.20.4 // indirect
+	lux.network/go-bip32 v1.1.3 // indirect
+	lux.network/go-bip39 v1.2.2 // indirect
+	lux.network/ids v1.3.5 // indirect
+	lux.network/log v1.6.4 // indirect
+	lux.network/math v1.5.4 // indirect
+	lux.network/math/big v0.1.1 // indirect
+	lux.network/metric v1.11.4 // indirect
+	lux.network/mock v0.2.1 // indirect
+	lux.network/rpc v1.1.3 // indirect
+	lux.network/sampler v1.2.1 // indirect
+	lux.network/tls v1.1.3 // indirect
 	github.com/mattn/go-colorable v0.1.14 // indirect
 	github.com/mattn/go-isatty v0.0.20 // indirect
 	github.com/mr-tron/base58 v1.2.0 // indirect

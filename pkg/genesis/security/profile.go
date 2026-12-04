@@ -3,7 +3,7 @@
 
 // Package security implements the verification gate for a
 // genesis-pinned ChainSecurityProfile. It is the ONLY package in
-// luxfi/genesis that imports luxfi/consensus — the rest of pkg/genesis
+// lux.network/genesis that imports lux.network/consensus — the rest of pkg/genesis
 // stays consensus-dep-free so downstream tools that only need to parse
 // canonical genesis data can do so without dragging the consensus engine
 // (and its post-quantum threshold deps) into their go.mod.
@@ -30,8 +30,8 @@ import (
 	"errors"
 	"fmt"
 
-	consensusconfig "github.com/luxfi/consensus/config"
-	"github.com/luxfi/genesis/pkg/genesis"
+	consensusconfig "lux.network/consensus/config"
+	"lux.network/genesis/pkg/genesis"
 )
 
 // Errors returned by ResolveProfile when the pin fails to resolve to a

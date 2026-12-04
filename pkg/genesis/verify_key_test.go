@@ -5,7 +5,7 @@ import (
 	"fmt"
 	"testing"
 
-	"github.com/luxfi/genesis/pkg/genesis"
+	"lux.network/genesis/pkg/genesis"
 )
 
 func TestFee0Key(t *testing.T) {

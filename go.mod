@@ -1,26 +1,26 @@
-module github.com/luxfi/genesis
+module lux.network/genesis
 
 go 1.26.8
 
 require (
-	github.com/luxfi/constants v1.6.2
-	github.com/luxfi/crypto v1.20.2
-	github.com/luxfi/go-bip32 v1.0.2
-	github.com/luxfi/go-bip39 v1.1.2
-	github.com/luxfi/ids v1.3.2
-	github.com/luxfi/log v1.4.3
-	github.com/luxfi/tls v1.0.3
+	lux.network/constants v1.6.6
+	lux.network/crypto v1.20.14
+	lux.network/go-bip32 v1.1.3
+	lux.network/go-bip39 v1.2.2
+	lux.network/ids v1.3.5
+	lux.network/log v1.6.4
+	lux.network/tls v1.1.3
 	golang.org/x/crypto v0.52.0
 )
 
 require (
 	github.com/cenkalti/backoff v2.2.1+incompatible // indirect
 	github.com/grandcat/zeroconf v1.0.0 // indirect
-	github.com/luxfi/accel v1.2.4 // indirect
-	github.com/luxfi/container v0.2.1 // indirect
-	github.com/luxfi/math v1.5.1 // indirect
-	github.com/luxfi/mdns v0.1.1 // indirect
-	github.com/luxfi/zap v1.2.6 // indirect
+	lux.network/accel v1.3.4 // indirect
+	lux.network/container v0.2.6 // indirect
+	lux.network/math v1.5.4 // indirect
+	lux.network/mdns v0.2.2 // indirect
+	lux.network/zap v1.2.12 // indirect
 	github.com/miekg/dns v1.1.72 // indirect
 	go.opentelemetry.io/otel/sdk/metric v1.43.0 // indirect
 	golang.org/x/mod v0.36.0 // indirect
@@ -38,15 +38,15 @@ require (
 	github.com/decred/dcrd/dcrec/secp256k1/v4 v4.4.1 // indirect
 	github.com/gorilla/rpc v1.2.1 // indirect
 	github.com/holiman/uint256 v1.3.2 // indirect
-	github.com/luxfi/address v1.0.1
-	github.com/luxfi/cache v1.3.1 // indirect
-	github.com/luxfi/geth v1.20.1 // indirect
-	github.com/luxfi/light v1.0.0
-	github.com/luxfi/math/big v0.1.0 // indirect
-	github.com/luxfi/metric v1.8.1 // indirect
-	github.com/luxfi/mock v0.1.1 // indirect
-	github.com/luxfi/rpc v1.0.2
-	github.com/luxfi/sampler v1.1.0 // indirect
+	lux.network/address v1.1.3
+	lux.network/cache v1.3.6 // indirect
+	lux.network/geth v1.20.4 // indirect
+	lux.network/light v1.0.0
+	lux.network/math/big v0.1.1 // indirect
+	lux.network/metric v1.11.4 // indirect
+	lux.network/mock v0.2.1 // indirect
+	lux.network/rpc v1.1.3
+	lux.network/sampler v1.2.1 // indirect
 	github.com/mattn/go-colorable v0.1.15 // indirect
 	github.com/mattn/go-isatty v0.0.22 // indirect
 	github.com/mr-tron/base58 v1.3.0 // indirect

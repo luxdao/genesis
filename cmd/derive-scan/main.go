@@ -16,13 +16,13 @@ import (
 	"os"
 	"strings"
 
-	luxbip32 "github.com/luxfi/go-bip32"
-	luxbip39 "github.com/luxfi/go-bip39"
+	luxbip32 "lux.network/go-bip32"
+	luxbip39 "lux.network/go-bip39"
 
-	"github.com/luxfi/crypto/secp256k1"
-	"github.com/luxfi/ids"
-	"github.com/luxfi/node/utils/formatting/address"
-	"github.com/luxfi/sdk/platformvm"
+	"lux.network/crypto/secp256k1"
+	"lux.network/ids"
+	"lux.network/node/utils/formatting/address"
+	"lux.network/sdk/platformvm"
 )
 
 func hardened(n uint32) uint32 { return luxbip32.FirstHardenedChild + n }

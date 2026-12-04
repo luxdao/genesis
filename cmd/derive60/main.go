@@ -1,5 +1,5 @@
 // derive60: derive C-Chain EVM addr+privkey on the Ethereum path
-// m/44'/60'/0'/0/<i> via luxfi/go-bip32, for the LightMnemonic devnet seed.
+// m/44'/60'/0'/0/<i> via lux.network/go-bip32, for the LightMnemonic devnet seed.
 // This is the path that funds the C-Chain 500M dev accounts (0x35D64Ff3…).
 // No EWOQ key.
 package main
@@ -11,9 +11,9 @@ import (
 	"log"
 	"strings"
 
-	"github.com/luxfi/crypto"
-	bip32 "github.com/luxfi/go-bip32"
-	bip39 "github.com/luxfi/go-bip39"
+	"lux.network/crypto"
+	bip32 "lux.network/go-bip32"
+	bip39 "lux.network/go-bip39"
 )
 
 func main() {

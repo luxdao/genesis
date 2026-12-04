@@ -23,7 +23,7 @@ import (
 	"os"
 	"path/filepath"
 
-	"github.com/luxfi/genesis/pkg/genesis"
+	"lux.network/genesis/pkg/genesis"
 )
 
 // Network ID constants (P-Chain)
@@ -471,7 +471,7 @@ func GetConfig(networkID uint32) (*genesis.Config, error) {
 
 // IsCustom reports whether the networkID is a user-defined network
 // outside the well-known {Mainnet, Testnet, Devnet, Local + their
-// C-Chain aliases} set. Mirrors luxfi/constants.IsCustom; both the
+// C-Chain aliases} set. Mirrors lux.network/constants.IsCustom; both the
 // genesis layer and the constants layer agree on the classification
 // so a network can be classified consistently end-to-end.
 func IsCustom(networkID uint32) bool {

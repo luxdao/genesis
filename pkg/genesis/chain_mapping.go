@@ -7,7 +7,7 @@ import (
 	"encoding/json"
 	"fmt"
 
-	"github.com/luxfi/ids"
+	"lux.network/ids"
 )
 
 // ChainRole represents the role/purpose of a chain in the network
@@ -234,9 +234,9 @@ func DefaultMainnetMapping() *ChainMapping {
 			},
 			RoleFHE: {
 				// LP-134: F-Chain runs ThresholdVM in FHE mode. The canonical
-				// native chain ID awaits luxfi/ids.FChainID — the ids native-
+				// native chain ID awaits lux.network/ids.FChainID — the ids native-
 				// chain set (P/C/X/Q/A/B/T/Z/G/I/K/D) is closed, so adding F/M
-				// is a separate luxfi/ids change. The active genesis path pins
+				// is a separate lux.network/ids change. The active genesis path pins
 				// the EVM chainId in fchain.json (97269/97268/97270/32327).
 				ChainID: ids.Empty,
 				VMID:    ids.Empty, // ThresholdVM (FHE mode)
@@ -247,7 +247,7 @@ func DefaultMainnetMapping() *ChainMapping {
 			RoleMPC: {
 				// LP-134: M-Chain runs ThresholdVM in MPC mode (CGGMP21 / FROST
 				// bridge custody). Canonical native chain ID awaits
-				// luxfi/ids.MChainID; the active genesis path pins the EVM
+				// lux.network/ids.MChainID; the active genesis path pins the EVM
 				// chainId in mchain.json (97369/97368/97370/32437).
 				ChainID: ids.Empty,
 				VMID:    ids.Empty, // ThresholdVM (MPC mode)

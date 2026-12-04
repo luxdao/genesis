@@ -12,10 +12,10 @@ import (
 	"testing"
 	"time"
 
-	"github.com/luxfi/crypto/secp256k1"
-	"github.com/luxfi/genesis/pkg/genesis"
-	"github.com/luxfi/ids"
-	"github.com/luxfi/utxo/secp256k1fx"
+	"lux.network/crypto/secp256k1"
+	"lux.network/genesis/pkg/genesis"
+	"lux.network/ids"
+	"lux.network/utxo/secp256k1fx"
 )
 
 func rpc(url, method string, params interface{}) (json.RawMessage, error) {

@@ -13,11 +13,11 @@ import (
 	"strings"
 	"time"
 
-	"github.com/luxfi/crypto/secp256k1"
-	"github.com/luxfi/go-bip32"
-	"github.com/luxfi/go-bip39"
-	"github.com/luxfi/ids"
-	"github.com/luxfi/node/utils/formatting/address"
+	"lux.network/crypto/secp256k1"
+	"lux.network/go-bip32"
+	"lux.network/go-bip39"
+	"lux.network/ids"
+	"lux.network/node/utils/formatting/address"
 )
 
 const numAccounts = 100

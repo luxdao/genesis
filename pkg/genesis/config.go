@@ -9,8 +9,8 @@ import (
 	"os"
 	"path/filepath"
 
-	"github.com/luxfi/constants"
-	"github.com/luxfi/ids"
+	"lux.network/constants"
+	"lux.network/ids"
 )
 
 // GetConfig returns the genesis config for a network, loading from files

@@ -16,13 +16,13 @@ import (
 // This test enforces the pairing here, from the two files alone, because no
 // shipped luxd enforces it and none reads the field yet:
 //
-//   - extras.ChainConfig.verifyFeeSplit (luxfi/evm main) refuses an unpaired
+//   - extras.ChainConfig.verifyFeeSplit (lux.network/evm main) refuses an unpaired
 //     config, but exists in no evm tag, so no binary carries the guard.
 //   - plugin/evm parseGenesis populates extras by naming each genesis config key
 //     it supports (evmTimestamp, durangoTimestamp, quasarTimestamp,
 //     fortunaTimestamp, graniteTimestamp, precompile keys, feeConfig,
 //     allowFeeRecipients). feeSplitTimestamp is in that list on no tag and not on
-//     main either, and luxfi/evm holds extras in a side map rather than in the
+//     main either, and lux.network/evm holds extras in a side map rather than in the
 //     ChainConfig JSON, so the key cannot arrive by plain unmarshal. Until
 //     parseGenesis names it, feeSplitTimestamp in a cchain.json is inert: it
 //     neither activates the split nor fails a boot.

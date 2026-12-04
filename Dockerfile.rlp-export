@@ -6,7 +6,7 @@
 # lives outside the root module.
 #
 # Build:
-#   docker build -f Dockerfile.rlp-export -t ghcr.io/luxfi/rlp-export:vX.Y.Z .
+#   docker build -f Dockerfile.rlp-export -t oci.hanzo.ai/luxdao/rlp-export:vX.Y.Z .
 FROM golang:1.26-alpine AS builder
 
 WORKDIR /src

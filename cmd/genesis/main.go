@@ -29,8 +29,8 @@ import (
 	"path/filepath"
 	"strings"
 
-	"github.com/luxfi/constants"
-	"github.com/luxfi/genesis/pkg/genesis"
+	"lux.network/constants"
+	"lux.network/genesis/pkg/genesis"
 )
 
 func main() {

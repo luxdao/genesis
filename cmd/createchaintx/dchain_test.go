@@ -9,7 +9,7 @@ import (
 	"path/filepath"
 	"testing"
 
-	"github.com/luxfi/constants"
+	"lux.network/constants"
 )
 
 // TestResolveDChainVMID locks the D-Chain vmID to the DexVMID and asserts its

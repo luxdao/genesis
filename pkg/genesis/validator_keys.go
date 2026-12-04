@@ -11,10 +11,10 @@ import (
 	"path/filepath"
 	"strings"
 
-	"github.com/luxfi/address"
-	"github.com/luxfi/crypto"
-	"github.com/luxfi/crypto/secp256k1"
-	"github.com/luxfi/ids"
+	"lux.network/address"
+	"lux.network/crypto"
+	"lux.network/crypto/secp256k1"
+	"lux.network/ids"
 )
 
 // Common allocation amounts

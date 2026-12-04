@@ -12,7 +12,7 @@ import (
 )
 
 // TestNoBrandShadow guards Task #109: L2 genesis lives in per-brand
-// universe repos (hanzoai/universe, zooai/universe), not in luxfi/genesis.
+// universe repos (hanzoai/universe, zooai/universe), not in lux.network/genesis.
 //
 // It walks ./configs/ at repo root and asserts no genesis.json sits under
 // any top-level configs/hanzo-* or configs/zoo-* directory. Tombstone
@@ -42,7 +42,7 @@ func TestNoBrandShadow(t *testing.T) {
 		if hasGenesisJSON(t, dir) {
 			t.Errorf("brand shadow detected: %s/genesis.json exists at top level configs/; "+
 				"per Task #109, L2 genesis must live in hanzoai/universe or zooai/universe, "+
-				"not in luxfi/genesis. If this is a pars-*/spc-* dir, move it under configs/_orphan-l2/.",
+				"not in lux.network/genesis. If this is a pars-*/spc-* dir, move it under configs/_orphan-l2/.",
 				name)
 		}
 	}

@@ -13,24 +13,24 @@ import (
 	"strings"
 	"time"
 
-	"github.com/luxfi/constants"
+	"lux.network/constants"
 	// ML-DSA-65 (FIPS 204) deterministic keygen — canonical lux/crypto
 	// package. NewKeyFromSeed accepts the 32-byte ξ FIPS 204 §5.1 KeyGen
 	// consumes; the HIP-0077 SHAKE-256(label || child_seed) expansion
 	// happens at the call site below (mldsaKeygenFromChildSeed) so the
 	// derivation is byte-for-byte reproducible against the prior CIRCL
 	// stop-gap.
-	"github.com/luxfi/crypto"
-	"github.com/luxfi/crypto/bls"
-	"github.com/luxfi/crypto/keccak256"
-	"github.com/luxfi/crypto/pq/mldsa/mldsa65"
-	"github.com/luxfi/crypto/secp256k1"
-	"github.com/luxfi/go-bip32"
-	"github.com/luxfi/go-bip39"
-	"github.com/luxfi/ids"
-	"github.com/luxfi/light"
-	"github.com/luxfi/log"
-	luxtls "github.com/luxfi/tls"
+	"lux.network/crypto"
+	"lux.network/crypto/bls"
+	"lux.network/crypto/keccak256"
+	"lux.network/crypto/pq/mldsa/mldsa65"
+	"lux.network/crypto/secp256k1"
+	"lux.network/go-bip32"
+	"lux.network/go-bip39"
+	"lux.network/ids"
+	"lux.network/light"
+	"lux.network/log"
+	luxtls "lux.network/tls"
 	"golang.org/x/crypto/sha3"
 )
 
@@ -76,7 +76,7 @@ const (
 	// 1337). RefuseLightMnemonicOnProduction enforces it cannot be used
 	// on mainnet/testnet/devnet (network IDs 1/2/3).
 	//
-	// Single source of truth: github.com/luxfi/light.Mnemonic. This is a
+	// Single source of truth: lux.network/light.Mnemonic. This is a
 	// backward-compat re-export so existing genesis.LightMnemonic callers
 	// keep working; do not re-declare the literal here.
 	LightMnemonic = light.Mnemonic
@@ -154,7 +154,7 @@ func loadNodeKey(nodeDir string) (*KeyInfo, error) {
 		}
 	}
 
-	// Use github.com/luxfi/tls to correctly derive node ID (same method as luxd)
+	// Use lux.network/tls to correctly derive node ID (same method as luxd)
 	tlsCert, err := luxtls.LoadTLSCertFromBytes(keyPEM, certPEM)
 	if err != nil {
 		return nil, fmt.Errorf("failed to load TLS cert: %w", err)
@@ -496,7 +496,7 @@ func LoadKeysFromMnemonic(mnemonic string, numAccounts int) ([]KeyInfo, error) {
 // with our ML-DSA key.
 //
 // The 32-byte ξ is then handed verbatim to
-// github.com/luxfi/crypto/pq/mldsa/mldsa65.NewKeyFromSeed: at len == 32
+// lux.network/crypto/pq/mldsa/mldsa65.NewKeyFromSeed: at len == 32
 // the package wires the seed straight into the FIPS 204 §5.1 KeyGen, so
 // the keypair is byte-for-byte reproducible against the prior CIRCL
 // stop-gap (which the canonical package wraps unchanged).

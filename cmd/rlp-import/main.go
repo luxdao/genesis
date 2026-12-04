@@ -304,7 +304,7 @@ func waitForLuxd(rpc string, timeout time.Duration) error {
 }
 
 // jsonRPCRequest is the canonical JSON-RPC 2.0 request envelope. Inlined
-// here to keep this binary dependency-light — no luxfi/sdk imports needed.
+// here to keep this binary dependency-light — no lux.network/sdk imports needed.
 type jsonRPCRequest struct {
 	JSONRPC string        `json:"jsonrpc"`
 	Method  string        `json:"method"`

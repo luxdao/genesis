@@ -4,7 +4,7 @@
 
 ## Overview
 
-This document describes the genesis configuration required for importing SubnetEVM blocks into `luxfi/geth`. The genesis MUST match the original SubnetEVM genesis exactly to ensure cryptographic integrity.
+This document describes the genesis configuration required for importing SubnetEVM blocks into `lux.network/geth`. The genesis MUST match the original SubnetEVM genesis exactly to ensure cryptographic integrity.
 
 ## Genesis Hash
 
@@ -71,7 +71,7 @@ This hash is computed from the canonical genesis configuration below. Any deviat
 
 ### SubnetEVM-Specific Fields
 
-These fields are **REQUIRED** in `luxfi/geth` for SubnetEVM compatibility:
+These fields are **REQUIRED** in `lux.network/geth` for SubnetEVM compatibility:
 
 #### `evmTimestamp`
 
@@ -186,5 +186,5 @@ If state roots match until block N then fail:
 
 ## Version Requirements
 
-- `luxfi/geth` >= v1.16.55
+- `lux.network/geth` >= v1.16.55
 - Must include SubnetEVM gas accounting patches

@@ -5,7 +5,7 @@ package genesis
 
 // security_profile.go — pure-data carriers for the chain-wide
 // ChainSecurityProfile pin. The Resolve / Validate / ComputeHash gate
-// that actually consults luxfi/consensus lives in pkg/genesis/security
+// that actually consults lux.network/consensus lives in pkg/genesis/security
 // to keep this package consensus-dep-free (one and only one direction:
 // consensus consumes genesis, never the other way).
 //

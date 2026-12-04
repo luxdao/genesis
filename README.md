@@ -2,7 +2,7 @@
 
 # Lux Network Genesis Configurations
 
-[![Open in Hanzo](https://hanzo.app/badges/open-in-hanzo.svg)](https://hanzo.app/dev/open?repo=github.com/luxfi/genesis&ref=main&action=open) [![Edit with Hanzo](https://hanzo.app/badges/edit-with-hanzo.svg)](https://hanzo.app/dev/open?repo=github.com/luxfi/genesis&ref=main&action=edit) [![Deploy with Hanzo](https://hanzo.app/badges/deploy-with-hanzo.svg)](https://hanzo.app/dev/open?repo=github.com/luxfi/genesis&ref=main&action=deploy)
+[![Open in Hanzo](https://hanzo.app/badges/open-in-hanzo.svg)](https://hanzo.app/dev/open?repo=lux.network/genesis&ref=main&action=open) [![Edit with Hanzo](https://hanzo.app/badges/edit-with-hanzo.svg)](https://hanzo.app/dev/open?repo=lux.network/genesis&ref=main&action=edit) [![Deploy with Hanzo](https://hanzo.app/badges/deploy-with-hanzo.svg)](https://hanzo.app/dev/open?repo=lux.network/genesis&ref=main&action=deploy)
 
 This repository contains the canonical genesis configurations for all Lux networks.
 
@@ -120,7 +120,7 @@ All networks use the same production genesis account:
 
 Blockchain state exports and RLP-encoded blocks are maintained in a separate repository:
 
-**Repository**: [github.com/luxfi/state](https://github.com/luxfi/state)
+**Repository**: [lux.network/state](https://github.com/luxdao/state)
 
 ### Available Data
 
@@ -135,8 +135,8 @@ Blockchain state exports and RLP-encoded blocks are maintained in a separate rep
 
 ```bash
 # Clone repos
-git clone https://github.com/luxfi/genesis
-git clone https://github.com/luxfi/state
+git clone https://github.com/luxdao/genesis
+git clone https://github.com/luxdao/state
 
 # Initialize with genesis
 jq -r .cChainGenesis genesis/configs/mainnet/genesis.json > cchain.json

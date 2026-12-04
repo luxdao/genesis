@@ -9,7 +9,7 @@ import (
 )
 
 // upgradeKeys holds the top-level keys of an upgrade.json and nothing else:
-// the same three fields as luxfi/evm's params/extras UpgradeConfig. The C-Chain
+// the same three fields as lux.network/evm's params/extras UpgradeConfig. The C-Chain
 // VM decodes upgrade bytes with DisallowUnknownFields (plugin/evm/vm.go), so a
 // key it does not know stops the chain from initializing at all.
 type upgradeKeys struct {

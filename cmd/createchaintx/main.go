@@ -4,11 +4,11 @@
 // Command createchaintx is the focused, immediate-unblock tool for registering
 // the 5 brand L2 EVMs (hanzo, zoo, pars, spc, osage) on a Quasar-era P-Chain.
 //
-// Decoupled from luxfi/cli: this tool does not call info.getBlockchainID(alias=X)
-// anywhere — it goes through luxfi/node/wallet/network/primary.MakeWallet which
+// Decoupled from lux.network/cli: this tool does not call info.getBlockchainID(alias=X)
+// anywhere — it goes through lux.network/node/wallet/network/primary.MakeWallet which
 // fail-softs to a P-only XCTX (BlockchainID = ids.Empty) when the network has no
 // X-Chain registered. That's the actual unblock — every other path you might
-// hit in luxfi/cli's PublicDeployer.loadWallet currently crashes because the
+// hit in lux.network/cli's PublicDeployer.loadWallet currently crashes because the
 // upstream sdk/wallet/primary still tries to look up X first.
 //
 // What this tool does, end-to-end:
@@ -95,17 +95,17 @@ import (
 	"strings"
 	"time"
 
-	luxbip32 "github.com/luxfi/go-bip32"
-	luxbip39 "github.com/luxfi/go-bip39"
+	luxbip32 "lux.network/go-bip32"
+	luxbip39 "lux.network/go-bip39"
 
-	"github.com/luxfi/crypto/secp256k1"
-	"github.com/luxfi/ids"
-	"github.com/luxfi/math/set"
-	"github.com/luxfi/node/utils/formatting/address"
-	"github.com/luxfi/node/wallet/network/primary"
-	"github.com/luxfi/sdk/info"
-	"github.com/luxfi/sdk/platformvm"
-	"github.com/luxfi/utxo/secp256k1fx"
+	"lux.network/crypto/secp256k1"
+	"lux.network/ids"
+	"lux.network/math/set"
+	"lux.network/node/utils/formatting/address"
+	"lux.network/node/wallet/network/primary"
+	"lux.network/sdk/info"
+	"lux.network/sdk/platformvm"
+	"lux.network/utxo/secp256k1fx"
 )
 
 // defaultVMID is the canonical EVM plugin VM ID baked into every luxd image
@@ -488,7 +488,7 @@ func main() {
 // hrpForEnv resolves the bech32 HRP for the given network env. lux primary
 // uses HRPs `lux` (mainnet, networkID=1), `test` (testnet, networkID=2),
 // `dev` (devnet/localnet, networkID=3 and 1337). The mapping lives in
-// luxfi/constants — we mirror it here so the tool is self-contained.
+// lux.network/constants — we mirror it here so the tool is self-contained.
 func hrpForEnv(env string) (string, error) {
 	switch strings.ToLower(env) {
 	case "mainnet":
@@ -550,7 +550,7 @@ func loadMnemonic(mnemonicFile, env string) (string, string, error) {
 }
 
 // fetchKMSMnemonic reads the `mnemonic` secret at path lux/<env>/staking from
-// luxfi/kms — the one place secrets live.
+// lux.network/kms — the one place secrets live.
 //
 //	GET ${KMS_ENDPOINT}/v1/kms/orgs/<org>/secrets/lux/<env>/staking/mnemonic
 //	Authorization: Bearer ${KMS_TOKEN}   (IAM-signed, resolved to <org>)
@@ -558,7 +558,7 @@ func loadMnemonic(mnemonicFile, env string) (string, string, error) {
 //
 // The server splits the path at its last "/" into (path, name), so the secret
 // path disambiguates the luxd env; the ?env= slug is the KMS environment and
-// defaults to "default", matching the luxfi/kms client's KMS_ENV.
+// defaults to "default", matching the lux.network/kms client's KMS_ENV.
 //
 // This previously called Infisical's /api/v3/secrets/raw. That endpoint is not
 // served by kms.lux.cloud or kms.hanzo.ai — a request there returns the

@@ -7,7 +7,7 @@ import (
 	"encoding/hex"
 	"testing"
 
-	"github.com/luxfi/address"
+	"lux.network/address"
 )
 
 // TestChainPrefixFormat covers the decomplected entry point: ChainPrefix carries

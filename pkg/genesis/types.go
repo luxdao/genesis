@@ -7,8 +7,8 @@ import (
 	"encoding/json"
 	"fmt"
 
-	"github.com/luxfi/constants"
-	"github.com/luxfi/ids"
+	"lux.network/constants"
+	"lux.network/ids"
 )
 
 // Config is the top-level genesis configuration
@@ -47,7 +47,7 @@ type Config struct {
 	// SecurityProfile is the genesis-level pin for this chain's locked
 	// ChainSecurityProfile (consensus/config). Carries the ProfileID
 	// byte plus the SHA3-384 content hash of the canonical profile.
-	// luxfi/node loads this at startup and refuses to boot if the live
+	// lux.network/node loads this at startup and refuses to boot if the live
 	// canonical profile content doesn't match the pinned hash.
 	//
 	// Optional in JSON so legacy genesis files keep parsing; node
@@ -59,7 +59,7 @@ type Config struct {
 	// declares Mode / Variant / TimeoutMs / Fallback once in the
 	// L1's genesis; every chain-VM in Chains inherits this unless it
 	// supplies its own override in ChainEntry.CertPolicy (LP-204
-	// §"L1 chain-VM mode selection"). luxfi/node parses this via
+	// §"L1 chain-VM mode selection"). lux.network/node parses this via
 	// consensus/config.ParseCertPolicy at boot and refuses to start
 	// the chain when Validate fails (LP-217 §"Validation rules").
 	//

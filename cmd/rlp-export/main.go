@@ -289,7 +289,7 @@ func waitForLuxd(ctx context.Context, rpc string, timeout time.Duration) error {
 }
 
 // jsonRPCRequest and jsonRPCResponse are inlined to keep this binary
-// dependency-light (no luxfi/sdk import — matches rlp-import's choice).
+// dependency-light (no lux.network/sdk import — matches rlp-import's choice).
 type jsonRPCRequest struct {
 	JSONRPC string        `json:"jsonrpc"`
 	Method  string        `json:"method"`

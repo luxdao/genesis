@@ -11,9 +11,9 @@ import (
 	"path/filepath"
 	"strings"
 
-	"github.com/luxfi/address"
-	"github.com/luxfi/constants"
-	"github.com/luxfi/ids"
+	"lux.network/address"
+	"lux.network/constants"
+	"lux.network/ids"
 )
 
 // Decimal places for different chains:

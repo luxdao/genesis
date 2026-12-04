@@ -4,7 +4,7 @@
 
 ### Fee split: scheduled on all three public C-Chains, with a governed destination
 
-`feeSplitTimestamp` activates luxfi/evm's `creditTxFee` split — half of every
+`feeSplitTimestamp` activates lux.network/evm's `creditTxFee` split — half of every
 transaction fee is truly burned (credited to no account, so total supply drops)
 and half is credited to the configured coinbase, i.e. to whatever the
 `rewardManagerConfig` precompile points at. The split changes HOW MUCH is kept;
@@ -41,7 +41,7 @@ the split fire. This is a SCHEDULE, not an activation:
   `feeConfig`, `allowFeeRecipients`). `feeSplitTimestamp` is now named there on
   `main` (`TestParseGenesisReadsFeeSplitTimestamp` /
   `TestParseGenesisRefusesSplitWithoutRewardManager` pin both the round-trip and
-  the refusal); on every SHIPPED tag it is still absent, and luxfi/evm keeps
+  the refusal); on every SHIPPED tag it is still absent, and lux.network/evm keeps
   extras in a side map rather than in the ChainConfig JSON (libevm integration
   was removed), so on those tags the key cannot arrive by plain unmarshal. On a
   shipped binary it stays inert — it neither activates the split nor fails a boot.
@@ -104,11 +104,11 @@ and it is owner-gated because it cycles the mainnet validator set. Do it in this
 order; each step has a check that must pass before the next.
 
 1. Get the fix into a deployable luxd. evm is a Go module, not the deployable;
-   luxd bundles it through `luxfi/chains`. The fix is on evm `main`, tagged
+   luxd bundles it through `lux.network/chains`. The fix is on evm `main`, tagged
    `v1.104.50` (parseGenesis reads the key; `core/fee_split.go` credits the
    coinbase `GetCoinbaseAt` resolves from RewardManager). Propagate it: bump
-   `luxfi/chains`' evm dep to `v1.104.50` and tag chains (it pins `v1.104.30`
-   today), then bump `luxfi/node`'s chains dep to that tag and tag node (`v1.36.177`
+   `lux.network/chains`' evm dep to `v1.104.50` and tag chains (it pins `v1.104.30`
+   today), then bump `lux.network/node`'s chains dep to that tag and tag node (`v1.36.177`
    → next patch). CI then builds the luxd image. The deployed fleet runs evm
    `v1.104.30` via chains `v1.7.26` (luxd v1.36.148), so the gap to `v1.104.50`
    is ~20 patches / 75 files — a normal patch-range bump, smaller than once
@@ -258,7 +258,7 @@ historical path to use.
 #### Library note
 
 ML-DSA-65 keygen currently uses `github.com/cloudflare/circl/sign/mldsa/mldsa65`
-because `github.com/luxfi/crypto/pq/mldsa` (v1.17.44) does not yet
+because `lux.network/crypto/pq/mldsa` (v1.17.44) does not yet
 expose a public `NewKeyFromSeed` entry point. Migration is tracked by
 a `TODO(canonical)` at the import site in `pkg/genesis/keys.go`; the
 canonical replacement MUST adopt the same

@@ -209,7 +209,7 @@ func TestContentHashChainName_DifferentEnvDifferentName(t *testing.T) {
 // TestBrandL2GenesisHasNoStateRootOrGenesisHash pins the Track D
 // regression: every <brand>-<env>/genesis.json under configs/ MUST NOT
 // embed a `stateRoot` or `genesisHash` field. These two fields override
-// the result of luxfi/geth/core/genesis.go::Genesis.Commit's flushAlloc
+// the result of lux.network/geth/core/genesis.go::Genesis.Commit's flushAlloc
 // — meaning any value present in the JSON silently displaces the
 // canonical alloc trie. The historical workaround that needed these
 // fields (Lux primary C-Chain header mismatch) is dead; the empirical

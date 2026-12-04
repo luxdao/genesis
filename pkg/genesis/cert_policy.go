@@ -5,7 +5,7 @@ package genesis
 
 // cert_policy.go — pure-data carrier for the per-chain CertPolicy pin
 // described by LP-217 §"Operator config". The Validate gate that
-// actually consults luxfi/consensus lives in
+// actually consults lux.network/consensus lives in
 // ~/work/lux/node/genesis/cert_policy.go to keep pkg/genesis
 // consensus-dep-free (same direction the SecurityProfile pin uses —
 // consensus consumes genesis, never the other way).

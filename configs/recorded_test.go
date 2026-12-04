@@ -9,10 +9,10 @@ import (
 
 // Mainnet and testnet boot the document their validators were born from: the
 // genesis.json of the luxd-genesis ConfigMap in lux-mainnet and lux-testnet
-// (luxfi/universe k8s/lux-{mainnet,testnet}/luxd-genesis.yaml), copied byte for
+// (lux.network/universe k8s/lux-{mainnet,testnet}/luxd-genesis.yaml), copied byte for
 // byte on 2026-09-23. Its C-Chain block 0 is 0x3f4fa2a0… (mainnet) and
-// 0x1c5fe377… (testnet), the first block of luxfi/state's exports; its C-Chain
-// blockchain ID is 2Hx3UMuW… and 5kjSQWfw…, pinned in luxfi/node where the
+// 0x1c5fe377… (testnet), the first block of lux.network/state's exports; its C-Chain
+// blockchain ID is 2Hx3UMuW… and 5kjSQWfw…, pinned in lux.network/node where the
 // builder is. A change to either document is a different network, so the
 // digest is pinned here and a change has to be made on purpose.
 func TestRecordedGenesisIsTheLiveDocument(t *testing.T) {

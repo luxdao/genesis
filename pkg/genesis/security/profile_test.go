@@ -10,8 +10,8 @@ import (
 	"strings"
 	"testing"
 
-	consensusconfig "github.com/luxfi/consensus/config"
-	"github.com/luxfi/genesis/pkg/genesis"
+	consensusconfig "lux.network/consensus/config"
+	"lux.network/genesis/pkg/genesis"
 )
 
 // TestSecurityProfile_Resolve_StrictPQ proves a genesis pin for the

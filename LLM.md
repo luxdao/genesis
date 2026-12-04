@@ -16,7 +16,7 @@ silent classification change.
 | SHA | Tag | Impact |
 |-----|-----|--------|
 | `85a8fc8` | v1.9.6 | Pin ChainSecurityProfile into Config + Resolve at load (closes F102 genesis layer) |
-| `1d73c8d` | v1.9.6 | Swap mldsa65 keygen from cloudflare/circl to luxfi/crypto/pq/mldsa |
+| `1d73c8d` | v1.9.6 | Swap mldsa65 keygen from cloudflare/circl to lux.network/crypto/pq/mldsa |
 | `e698307` | v1.9.5 | HD branch hardening + LightMnemonic production refusal (F12/F30/F31/F35) |
 | `fe4781c` | v1.9.5 | `LUX_DISABLE_CCHAIN=1` omits C-Chain from primary genesis |
 | `2b16f45` | v1.9.5 | Operator-overridable C-Chain genesis via `LUX_CCHAIN_GENESIS_FILE` |
@@ -24,7 +24,7 @@ silent classification change.
 ### Zoo testnet/devnet 39-char alloc address bug (May 2026)
 
 `zooai/universe/configs/genesis/{testnet,devnet}/genesis.json` (moved from
-`luxfi/genesis/configs/zoo-*/` in Task #109, 2026-06-04) shipped six alloc addresses with
+`lux.network/genesis/configs/zoo-*/` in Task #109, 2026-06-04) shipped six alloc addresses with
 only 39 hex chars instead of 40 — the leading `0` nibble was stripped at
 genesis-generation time (commit `2b46a8b`, "regenerate all network configs").
 The six bad addresses on both files were:
@@ -59,21 +59,21 @@ cannot reuse the name even after fixing the genesis. Work-around used
 on zoo testnet/devnet: issue under a throwaway name (`ZOOTEST123` /
 `ZOODEVTEST123`), then rewrite the krakend gateway endpoint so
 `/v1/chain/zoo/rpc` → `/v1/chain/<new-bcID>/rpc`. The route
-`/v1/chain/<name>/rpc` is registered by `luxfi/node/chains/manager.go`
+`/v1/chain/<name>/rpc` is registered by `lux.network/node/chains/manager.go`
 *only* on successful VM init — broken chains never claim the route, so
 gateway-side rewrite is sufficient.
 
 ### Active versions
 - Repo: `v1.9.6` (next: `v1.9.7`).
-- Pinned by: `luxfi/node v1.26.10`.
-- Pulls: `luxfi/consensus v1.23.4+` (for `ChainSecurityProfile`
-  definition + `ComputeHash`), `luxfi/crypto v1.18.4+` (mldsa65 keygen).
+- Pinned by: `lux.network/node v1.26.10`.
+- Pulls: `lux.network/consensus v1.23.4+` (for `ChainSecurityProfile`
+  definition + `ComputeHash`), `lux.network/crypto v1.18.4+` (mldsa65 keygen).
 
 ### Cross-repo dependencies
-- `luxfi/consensus/config` → `ChainSecurityProfile`, `Resolve`,
+- `lux.network/consensus/config` → `ChainSecurityProfile`, `Resolve`,
   `ComputeHash`.
-- `luxfi/crypto/pq/mldsa/mldsa65` → validator key generation.
-- `luxfi/node/genesis/builder` → consumes this repo's JSON config and
+- `lux.network/crypto/pq/mldsa/mldsa65` → validator key generation.
+- `lux.network/node/genesis/builder` → consumes this repo's JSON config and
   converts types (string → ids.NodeID, uint64 → time.Duration).
 
 ### Where to look for X
@@ -212,7 +212,7 @@ Addresses are chain-independent — identical on every Lux, Hanzo and Zoo networ
 
 Bytecode provenance: `safe-global/safe-smart-account` v1.5.0 at
 `a2e19c6aa42a45ceec68057f3fa387f169c5b321`, built with solc 0.8.31 (optimizer 200,
-via-IR, cancun) under `luxfi/standard`'s `foundry.toml`.
+via-IR, cancun) under `lux.network/standard`'s `foundry.toml`.
 
 Because the alloc changed, the C-Chain state root — and therefore the genesis hash and
 the C-Chain blockchain ID — change with it. On a network that already has history this
@@ -396,7 +396,7 @@ Extract genesis from existing chain data:
 
 ## State Repository Integration
 
-Historical blockchain state is maintained separately in [luxfi/state](https://github.com/luxfi/state).
+Historical blockchain state is maintained separately in [lux.network/state](https://github.com/luxdao/state).
 
 ### Available State Data
 
@@ -412,8 +412,8 @@ Historical blockchain state is maintained separately in [luxfi/state](https://gi
 
 ```bash
 # Clone repos
-git clone https://github.com/luxfi/genesis
-git clone https://github.com/luxfi/state
+git clone https://github.com/luxdao/genesis
+git clone https://github.com/luxdao/state
 
 # Initialize with genesis
 geth init --datadir /tmp/lux genesis/configs/mainnet/cchain.json
@@ -502,7 +502,7 @@ Zoo genesis files had `fortunaTimestamp: 0` which activates Fortuna from block 0
 Set far-future timestamps for the pre-Quasar Edition upgrades that the
 imported Zoo blocks predate (the `quasarTimestamp`/`fortunaTimestamp`/
 `graniteTimestamp` JSON fields are preserved verbatim because they are
-the wire-format identifiers consumed by luxfi/evm; only the prose label
+the wire-format identifiers consumed by lux.network/evm; only the prose label
 moves to "Quasar Edition upgrades"):
 
 ```json
@@ -514,8 +514,8 @@ moves to "Quasar Edition upgrades"):
 ```
 
 ### Files Updated
-- `zooai/universe/configs/genesis/mainnet/genesis.json` (moved from `luxfi/genesis/configs/zoo-mainnet/` in Task #109)
-- `zooai/universe/configs/genesis/testnet/genesis.json` (moved from `luxfi/genesis/configs/zoo-testnet/` in Task #109)
+- `zooai/universe/configs/genesis/mainnet/genesis.json` (moved from `lux.network/genesis/configs/zoo-mainnet/` in Task #109)
+- `zooai/universe/configs/genesis/testnet/genesis.json` (moved from `lux.network/genesis/configs/zoo-testnet/` in Task #109)
 
 ### Verified Block Counts (2025-12-28)
 
@@ -720,7 +720,7 @@ The Lux EVM plugin has one canonical VM ID for both C-Chain and other EVM chains
 mgj786NP7uDwBCcq6YwThhaN8FLyybkCa4zBWTQbNgmK6k9A6
 ```
 
-This is `CB58(ids.ID{'e','v','m'})` per `luxfi/constants.EVMID`. luxd's chain manager, the lux-operator, and `luxfi/cli` all reference this one ID. Install the plugin binary at `~/.lux/plugins/mgj786NP7uDwBCcq6YwThhaN8FLyybkCa4zBWTQbNgmK6k9A6` — no other filename, no aliases.
+This is `CB58(ids.ID{'e','v','m'})` per `lux.network/constants.EVMID`. luxd's chain manager, the lux-operator, and `lux.network/cli` all reference this one ID. Install the plugin binary at `~/.lux/plugins/mgj786NP7uDwBCcq6YwThhaN8FLyybkCa4zBWTQbNgmK6k9A6` — no other filename, no aliases.
 
 ### Verified output (mainnet)
 
