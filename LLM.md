@@ -112,17 +112,17 @@ If genesis hash drifts → check `cChainGenesis` in `genesis.json` is the litera
 | Network | Network ID | Chain ID | Genesis Hash | Treasury |
 |---------|------------|----------|--------------|----------|
 | Mainnet | 1 | 96369 | `0x3f4fa2a0b0ce089f52bf0ae9199c75ffdd76ecafc987794050cb0d286f1ec61e` | 1.1T LUX |
-| Testnet | 2 | 96368 | `0xfc909f7e992d9cb91485f114f6d333f3823a12f2c72bbf51ed2c8eea749b2d2e` | 1.1T LUX |
+| Testnet | 2 | 96368 | `0x1c5fe37764b8bc146dc88bc1c2e0259cd8369b07a06439bcfa1782b5d4fb0995` | 1.1T LUX |
 | Devnet | 3 | 96367 | `0x836f6053473e4331bb347afc45b641f12075c63a302f4e56e64239a3ba4acd4b` | 1.1T LUX |
 | Local | 1337 | 1337 | - | 1.1T LUX |
 
-> **Historical note**: testnet was `0x1c5fe37764b8bc146dc88bc1c2e0259cd8369b07a06439bcfa1782b5d4fb0995`
-> and devnet was `0x53fe8be293555d20de41847f96081f4e8beca1ee2c206999ffbf7c70e497cf43`
-> before commits `2bf1ca3` (Shanghai/Cancun/Prague activated at genesis) and
-> `d3cbd78` (gasLimit bumped to 1B). Both networks were "block 0 fresh"
-> with no committed historical state, so the hash update is intentional;
-> rollouts after 2026-05-21 use the new hashes. Mainnet hash is unchanged
-> (its cChainGenesis is locked by the 1.08M-block historical chain).
+> Testnet block 0 is `0x1c5fe377…`, the genesis its validators were born from
+> (`configs/testnet/genesis.json` since f8c2794; served live on
+> `api.lux.cloud/testnet/v1/chain/C/rpc`). The `0xfc909f7e…` value once listed
+> here came from a fresh-genesis template that no running testnet used.
+> Devnet was `0x53fe8be293555d20de41847f96081f4e8beca1ee2c206999ffbf7c70e497cf43`
+> before `2bf1ca3` (Shanghai/Cancun/Prague at genesis) and `d3cbd78` (gasLimit
+> 1B). Mainnet's cChainGenesis is locked by its 1,082,780-block history.
 
 ### Primary-Network Letter Chains (all baked into genesis)
 
