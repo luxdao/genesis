@@ -6067,48 +6067,48 @@
   ],
   "initialStakers": [
     {
-      "nodeID": "NodeID-88PFzuGqGeUP4ULy7TVet6hcFWUrJMPpn",
+      "nodeID": "NodeID-2Cim46Q1m7yvTCEZMNh7LLUkecF2hmeRR",
       "rewardAddress": "P-dev10vj0c2t2q4yk7jl245qjdvsrka4h7x084k20zu",
       "delegationFee": 20000,
       "signer": {
-        "publicKey": "0xabdc8e0a005c478b20e319459ec9e5f1d05e501426675f4dc7fef467223c0c125f87ea27bd1517539d57fc0c343ea0d0",
-        "proofOfPossession": "0x936a628ebf2f4e8bc63853dd880ae7ff546c508a4d84c1b4e32e12510fdd4a7948b13acc08e997a5a892659f352fba9f1232e88d611af8fee6dd7aef36e84d4deed18beb8480185dfa2365202e5af430f8e1e6fb9c7e2582163138db3f8b98b5"
+        "publicKey": "0xa0dae5f431568fd5089a22e2b75c3b2242b5000956901a983286627fe20a7db6c51b11082ba974eb0a14e2cb13b6ab1c",
+        "proofOfPossession": "0xa1b56217251c2f2cbc746c1514cbca43edbdf3e2937f54b3d6fe898f9f6bdec5c710e105a81aaca229a16ef6549c879c111f46aa66bdd29cc904b4c7a399dfd3b0409ae1aa4966c4cfd062e34a26b430c18f75c76293223cfe32e662712dda15"
       }
     },
     {
-      "nodeID": "NodeID-DLV6Z1uQr3VkUTzMct37Hd5g2FrHoxP6M",
+      "nodeID": "NodeID-Q7Agtz8tfppSBGuoJesPvYAvoCUXhu98T",
       "rewardAddress": "P-dev10vj0c2t2q4yk7jl245qjdvsrka4h7x084k20zu",
       "delegationFee": 20000,
       "signer": {
-        "publicKey": "0xb5425525645ea7f4d73cbdaf806e05fac8e133def8cbbda4d436336044ceef002404af37fffbea0a420120d4bc944833",
-        "proofOfPossession": "0xa9ae74cc4f817eb9caaf9ff31beec9507cf3ba8890f5b46e63d312d529fb7b6089b4f679b35ab8af696833a421d6375b1065ddbdab34f8b898f2c771e854d2fdbfa73b2644c58916f66c2e5887601db3dddbee801027ce8f33b914384ec3c5e9"
+        "publicKey": "0xa8f0d9f16553ed691457e1185976180247a8f8c764d9eadf1fbf3b62531a1f954d95cbca6b2751404566adb3c9f664d3",
+        "proofOfPossession": "0xb3abb7e911a43cf975ae6e66b339f69edbb5a71e01c7e274715981200bb65a226927c237fac240c332b86d6c105553ce0449bc6604a228c88c50074bfdd8ab7b0fa9b8501dafca622cb47ab51f38f24c300f12825779bccbb98d2e08065c9ee1"
       }
     },
     {
-      "nodeID": "NodeID-HVN3xX9QhA2dYZoPsuxCj8Etq5zvWkqxB",
+      "nodeID": "NodeID-2eBjoyJ9wh2tXVxxFPc28TZG3m37gsi3k",
       "rewardAddress": "P-dev10vj0c2t2q4yk7jl245qjdvsrka4h7x084k20zu",
       "delegationFee": 20000,
       "signer": {
-        "publicKey": "0xa8ea278533cb58eb1b0ae442938facce804c553787d9741636fb937ad41b46ac18d59eeacb8d41b3632d26997d542b08",
-        "proofOfPossession": "0xb7a20c8675d406579c9cf69cbb20632ddf0497d35c401c22a365f6a847e23f73081f92e998b49f5f35efbf11c48408dc147224fad796305e26c6518f0c38db5d60cc067594ddb43bf45d2157f2ec683c234ee4d68564f88167235964e38b296a"
+        "publicKey": "0x804010f30adad51f210b7b800a176a770feda5817d9aa9c0c9229dcb3fa2c1737f4ff47191ae99e5310110c4bb294bc4",
+        "proofOfPossession": "0x8e8eae6e7a83597e013f96223615675e8d685c3dfd21873f4a11718914172b1c36fe5c623c7c2430dfb180f962c9e3e01019a0bf4e0634362f5d37cafbf00f6442a4e2967dcdaf4615e4811a3d31f175887d278edef5ce77df007ec9c5bf6e9f"
       }
     },
     {
-      "nodeID": "NodeID-6HKaooG1fhxofJ48X1ykCnJN5eDZzmvCw",
+      "nodeID": "NodeID-KZCNNHR1AEYbTRqcjGqLki7ZnGV8YS8Nq",
       "rewardAddress": "P-dev10vj0c2t2q4yk7jl245qjdvsrka4h7x084k20zu",
       "delegationFee": 20000,
       "signer": {
-        "publicKey": "0x8c97ea70538a0d86beec2831802261f045b1fa1d39020c5ea7b1ed4dff49ad696483c1e426b6278add8f99d94623cf12",
-        "proofOfPossession": "0x8d717cceda794a82fe90d8570bbf5f52ad2dd6c0ddf79def38babf1349bf65a7dc992fcc1f886027aec9e64367f2c8420922319a4452ef6d7e526aea9ae2c3c16918dadfb7202192518ab4cfb2756821f3faae20a3f4914e26903f7c57c4d8af"
+        "publicKey": "0x816d056018b162d6d218e4983819fae184bffd4560d195ccc19c6cd735a6c5b038ad6232d3b0bbf3938581efeac2ddfa",
+        "proofOfPossession": "0xa407f190640e1e1343214d52e39a1a3235d6fb99df07672c2ee28bceea9becb21e0bba1185d6cb09e7b29b2b27e834c8074125c155ab6b37a584f75b60585b377d4dbf6e90f2ea9728eeb64da23ddb51bb743f0f0ba274e1adae5d17d9b3ae43"
       }
     },
     {
-      "nodeID": "NodeID-4uZ5a5jo9siRTJPL5Ry747KoFR75qmhBw",
+      "nodeID": "NodeID-Mw91teX8Er2rWickjrzKnxEZgjn381oXc",
       "rewardAddress": "P-dev10vj0c2t2q4yk7jl245qjdvsrka4h7x084k20zu",
       "delegationFee": 20000,
       "signer": {
-        "publicKey": "0x8d30e3601f4471a7faf6125576cf4810fbe22cc54ccf39a2de42a1ca0cc777c7ac3c58d6b6ae87eeb53eeca13f9704de",
-        "proofOfPossession": "0x8e20acb5917e7e0655e923ad6754672e21078a8950a89143d61ae213b4327bb7b65e7fa1df9b7547aa6bb2c799e0c789051614e1980ba19df893dc23121c32397fb9449f7e700b9fcfbf360d824bfab95990eff2141d685fe1663a854df6ad3d"
+        "publicKey": "0x858e9fa514bd3649bb9bb471b57aa0006778f297e759bd58bacfc0e962511667100e57df4893a62421f9388c4485f57f",
+        "proofOfPossession": "0xb1ebf2179c4f267e1fe6302c9b56f5ce2511270034999ceb6cf7f38cfed949310242bc7390f14d62ddcb81623a94e5a1079502b15afbf78f9ecb623428787b1e080aae398c58724844d8385248f2aacab8ac6aa506f61f4097b2b12cce821062"
       }
     }
   ]
