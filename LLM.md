@@ -124,6 +124,14 @@ If genesis hash drifts → check `cChainGenesis` in `genesis.json` is the litera
 > before `2bf1ca3` (Shanghai/Cancun/Prague at genesis) and `d3cbd78` (gasLimit
 > 1B). Mainnet's cChainGenesis is locked by its 1,082,780-block history.
 
+> A recorded network's precompile upgrades activate after its C-Chain genesis
+> timestamp. An activation at or before it is configured into the genesis state
+> and changes block 0. Testnet's first sixteen (`aiMiningConfig` … `zkConfig`)
+> activate at 1797292800 (2026-12-15T00:00:00Z), after block 219, and the rest
+> at 1766708400. A fresh luxd 1.37.14 then derives `0x1c5fe377…`.
+> `TestRecordedUpgradesActivateAfterGenesis` and `TestUpgradeScheduleIsOrdered`
+> hold both rules.
+
 ### Primary-Network Letter Chains (all baked into genesis)
 
 Every primary network ships **all 10 letter-chain shards**, so every chain

@@ -8,90 +8,6 @@
   },
   "precompileUpgrades": [
     {
-      "aiMiningConfig": {
-        "blockTimestamp": 0
-      }
-    },
-    {
-      "blake3Config": {
-        "blockTimestamp": 0
-      }
-    },
-    {
-      "cggmp21Config": {
-        "blockTimestamp": 0
-      }
-    },
-    {
-      "deadZeroConfig": {
-        "blockTimestamp": 0
-      }
-    },
-    {
-      "deadConfig": {
-        "blockTimestamp": 0
-      }
-    },
-    {
-      "deadFullConfig": {
-        "blockTimestamp": 0
-      }
-    },
-    {
-      "routerConfig": {
-        "blockTimestamp": 0,
-        "v3QuoterAddress": "0x0000000000000000000000000000000000000000",
-        "v3FactoryAddress": "0x0000000000000000000000000000000000000000",
-        "v2RouterAddress": "0x0000000000000000000000000000000000000000",
-        "v2FactoryAddress": "0x0000000000000000000000000000000000000000"
-      }
-    },
-    {
-      "fheConfig": {
-        "blockTimestamp": 0
-      }
-    },
-    {
-      "frostConfig": {
-        "blockTimestamp": 0
-      }
-    },
-    {
-      "graphConfig": {
-        "blockTimestamp": 0
-      }
-    },
-    {
-      "hpkeConfig": {
-        "blockTimestamp": 0
-      }
-    },
-    {
-      "mldsaConfig": {
-        "blockTimestamp": 0
-      }
-    },
-    {
-      "mlkemConfig": {
-        "blockTimestamp": 0
-      }
-    },
-    {
-      "ringConfig": {
-        "blockTimestamp": 0
-      }
-    },
-    {
-      "slhdsaConfig": {
-        "blockTimestamp": 0
-      }
-    },
-    {
-      "zkConfig": {
-        "blockTimestamp": 0
-      }
-    },
-    {
       "pulsarConfig": {
         "blockTimestamp": 1766708400
       }
@@ -300,6 +216,90 @@
     {
       "v3Config": {
         "blockTimestamp": 1766708400
+      }
+    },
+    {
+      "aiMiningConfig": {
+        "blockTimestamp": 1797292800
+      }
+    },
+    {
+      "blake3Config": {
+        "blockTimestamp": 1797292800
+      }
+    },
+    {
+      "cggmp21Config": {
+        "blockTimestamp": 1797292800
+      }
+    },
+    {
+      "deadZeroConfig": {
+        "blockTimestamp": 1797292800
+      }
+    },
+    {
+      "deadConfig": {
+        "blockTimestamp": 1797292800
+      }
+    },
+    {
+      "deadFullConfig": {
+        "blockTimestamp": 1797292800
+      }
+    },
+    {
+      "routerConfig": {
+        "blockTimestamp": 1797292800,
+        "v3QuoterAddress": "0x0000000000000000000000000000000000000000",
+        "v3FactoryAddress": "0x0000000000000000000000000000000000000000",
+        "v2RouterAddress": "0x0000000000000000000000000000000000000000",
+        "v2FactoryAddress": "0x0000000000000000000000000000000000000000"
+      }
+    },
+    {
+      "fheConfig": {
+        "blockTimestamp": 1797292800
+      }
+    },
+    {
+      "frostConfig": {
+        "blockTimestamp": 1797292800
+      }
+    },
+    {
+      "graphConfig": {
+        "blockTimestamp": 1797292800
+      }
+    },
+    {
+      "hpkeConfig": {
+        "blockTimestamp": 1797292800
+      }
+    },
+    {
+      "mldsaConfig": {
+        "blockTimestamp": 1797292800
+      }
+    },
+    {
+      "mlkemConfig": {
+        "blockTimestamp": 1797292800
+      }
+    },
+    {
+      "ringConfig": {
+        "blockTimestamp": 1797292800
+      }
+    },
+    {
+      "slhdsaConfig": {
+        "blockTimestamp": 1797292800
+      }
+    },
+    {
+      "zkConfig": {
+        "blockTimestamp": 1797292800
       }
     }
   ],
