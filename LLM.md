@@ -457,6 +457,24 @@ State repo RLP uses LuxEVM header encoding:
 | 4 | NodeID-MrdgTgPuddyo7anomKr4akMcoKzVKcgbG | P-lux1jjs4nx7ul4d6pnsjtpv2khzu8p4yctegvass46 |
 | 5 | NodeID-Mgd5yHs4pe6qRjkBcW5Y7oqHA51j4afcC | P-lux1970ngvf6s6rsndrkvjzr6lfvf2tdl30529c435 |
 
+## Devnet Validators (strict-PQ, fresh genesis)
+
+Devnet's five stakers are native strict-PQ identities: each NodeID is derived
+from its ML-DSA-65 public key (`ids.NodeIDSchemeMLDSA65.DeriveMLDSA(ids.Empty,
+pub)`), so no grandfather bindings apply. Each staker's TLS, BLS and ML-DSA keys
+were minted straight into Hanzo KMS (org `lux`, env `devnet`); only the public
+NodeID, BLS key and proof of possession are in `configs/devnet/pchain.json`.
+`configs/devnet/bootstrappers.json` is empty: deployments pass
+`--bootstrap-nodes` for the seats they run.
+
+| Seat | NodeID | KMS secret |
+|------|--------|------------|
+| 0 | NodeID-2Cim46Q1m7yvTCEZMNh7LLUkecF2hmeRR | /staking/node-0 |
+| 1 | NodeID-Q7Agtz8tfppSBGuoJesPvYAvoCUXhu98T | /staking/node-1 |
+| 2 | NodeID-2eBjoyJ9wh2tXVxxFPc28TZG3m37gsi3k | /staking/node-2 |
+| 3 | NodeID-KZCNNHR1AEYbTRqcjGqLki7ZnGV8YS8Nq | /staking/node-3 |
+| 4 | NodeID-Mw91teX8Er2rWickjrzKnxEZgjn381oXc | /staking/node-4 |
+
 ## Token Decimals
 
 ```go
