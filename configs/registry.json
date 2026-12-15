@@ -1,0 +1,160 @@
+{
+  "schema_version": 1,
+  "environments": [
+    {
+      "family": "lux",
+      "environment": "mainnet",
+      "network_id": 1,
+      "evm_chain_id": 96369,
+      "chain_id_32": "0xaa2e4f4a082f7cf6ae85bc6f8bf898c07d8e1601a3c30261200f140f3c5e1ee2",
+      "pchain_blockchain_id": "2Hx3UMuWA6mSQHwZ8SYcqnWUUAj4T3jHbD5HFFa1SiCdPq9TvU",
+      "genesis_block0_hash": "0x3f4fa2a0b0ce089f52bf0ae9199c75ffdd76ecafc987794050cb0d286f1ec61e",
+      "genesis_state_root": "0x2d1cedac263020c5c56ef962f6abe0da1f5217bdc6468f8c9258a0ea23699e80",
+      "signing_domain": "lux:v1:lux:mainnet:net1:evm96369",
+      "security_profile": {
+        "name": "StrictPQ",
+        "profile_id": 1,
+        "profile_hash_hex": "cf3f2cd7b54cfc2cb88b741f38514c58aef7f7184379c7ea454e16c3e54f7d5b04aaafd3817db676d96099e1c2e1fd1c"
+      },
+      "evm_genesis_sha256": "e66a9417924a6044938e2d9969b2a3336761ade6ce862fa64fa6f265047597f2",
+      "source_path": "mainnet/genesis.json#cChainGenesis"
+    },
+    {
+      "family": "lux",
+      "environment": "testnet",
+      "network_id": 2,
+      "evm_chain_id": 96368,
+      "chain_id_32": "0x0acb6615a983d6e4ee455506e948f7d053deba19f265cba5d1aa9a28c56512a7",
+      "pchain_blockchain_id": "5kjSQWfw5GTuyxX5jxwaugpB2DAawsqtCfW8riWpwrFBuWZMi",
+      "genesis_block0_hash": "0x1c5fe37764b8bc146dc88bc1c2e0259cd8369b07a06439bcfa1782b5d4fb0995",
+      "genesis_state_root": "0x2d1cedac263020c5c56ef962f6abe0da1f5217bdc6468f8c9258a0ea23699e80",
+      "signing_domain": "lux:v1:lux:testnet:net2:evm96368",
+      "security_profile": {
+        "name": "StrictPQ",
+        "profile_id": 1,
+        "profile_hash_hex": "cf3f2cd7b54cfc2cb88b741f38514c58aef7f7184379c7ea454e16c3e54f7d5b04aaafd3817db676d96099e1c2e1fd1c"
+      },
+      "evm_genesis_sha256": "eaefed51a9c23d00f6e64f9be55162d82c55299be0634d788cb833108d4c0eba",
+      "source_path": "testnet/genesis.json#cChainGenesis"
+    },
+    {
+      "family": "lux",
+      "environment": "devnet",
+      "network_id": 3,
+      "evm_chain_id": 96367,
+      "chain_id_32": "0x10675b7751fe8aa5ea634e7516ef4206daf982a4b472cf5a505f45b300310aad",
+      "genesis_block0_hash": "0x10675b7751fe8aa5ea634e7516ef4206daf982a4b472cf5a505f45b300310aad",
+      "genesis_state_root": "0xaeef4d294f43ca6f6d0420de6776be3c41b0b8ec2c6d4e0b16d036db483b8c00",
+      "signing_domain": "lux:v1:lux:devnet:net3:evm96367",
+      "security_profile": {
+        "name": "StrictPQ",
+        "profile_id": 1,
+        "profile_hash_hex": "cf3f2cd7b54cfc2cb88b741f38514c58aef7f7184379c7ea454e16c3e54f7d5b04aaafd3817db676d96099e1c2e1fd1c"
+      },
+      "evm_genesis_sha256": "e3ee496f653323506dde6428b9dd1b3bbb5f216fe0543b61430f85d0a96062d4",
+      "source_path": "devnet/cchain.json"
+    },
+    {
+      "family": "hanzo",
+      "environment": "mainnet",
+      "network_id": 1,
+      "evm_chain_id": 36963,
+      "chain_id_32": "0x67e2e39e0fb845d766ac377f8ecda5a0bcdfcbe45bbaa88be03125359678d03e",
+      "genesis_block0_hash": "0x67e2e39e0fb845d766ac377f8ecda5a0bcdfcbe45bbaa88be03125359678d03e",
+      "genesis_state_root": "0x8427bd37c28895a45fb830c667f0705c57dba4a09a227c7b9aef27ca4a9dd1da",
+      "signing_domain": "lux:v1:hanzo:mainnet:net1:evm36963",
+      "security_profile": {
+        "name": "StrictPQ",
+        "profile_id": 1,
+        "profile_hash_hex": "cf3f2cd7b54cfc2cb88b741f38514c58aef7f7184379c7ea454e16c3e54f7d5b04aaafd3817db676d96099e1c2e1fd1c"
+      },
+      "evm_genesis_sha256": "1bf83850fe99ee393d50dcd478bad0b016c2c516742a31ee2409fd999d2e4adc",
+      "source_path": "registry/hanzo-mainnet.json"
+    },
+    {
+      "family": "hanzo",
+      "environment": "testnet",
+      "network_id": 2,
+      "evm_chain_id": 36962,
+      "chain_id_32": "0xde3769d7ea9689757f55d7f56929061ee3a3cbce59ce7db2b14f3b7a87f5fdbb",
+      "genesis_block0_hash": "0xde3769d7ea9689757f55d7f56929061ee3a3cbce59ce7db2b14f3b7a87f5fdbb",
+      "genesis_state_root": "0x24558437bb4598807cdc0ff3bf772787528ba408b33d6e757d279baf0bdbf57d",
+      "signing_domain": "lux:v1:hanzo:testnet:net2:evm36962",
+      "security_profile": {
+        "name": "StrictPQ",
+        "profile_id": 1,
+        "profile_hash_hex": "cf3f2cd7b54cfc2cb88b741f38514c58aef7f7184379c7ea454e16c3e54f7d5b04aaafd3817db676d96099e1c2e1fd1c"
+      },
+      "evm_genesis_sha256": "9d8dd7a16edcc896251c135f4dcab248f7041389e1a8e8e818a434a77b682cfa",
+      "source_path": "registry/hanzo-testnet.json"
+    },
+    {
+      "family": "hanzo",
+      "environment": "devnet",
+      "network_id": 3,
+      "evm_chain_id": 36964,
+      "chain_id_32": "0x6b7ad62025711020d236e9f4b9d9de49db5cab94564bf8380e5063415f75c77a",
+      "genesis_block0_hash": "0x6b7ad62025711020d236e9f4b9d9de49db5cab94564bf8380e5063415f75c77a",
+      "genesis_state_root": "0xbcb50dbe24ba0b723cd18c902e50e737b0e53c4ffb5b1c1470a97380c4a852ba",
+      "signing_domain": "lux:v1:hanzo:devnet:net3:evm36964",
+      "security_profile": {
+        "name": "StrictPQ",
+        "profile_id": 1,
+        "profile_hash_hex": "cf3f2cd7b54cfc2cb88b741f38514c58aef7f7184379c7ea454e16c3e54f7d5b04aaafd3817db676d96099e1c2e1fd1c"
+      },
+      "evm_genesis_sha256": "46f94d035fd235d62f636b929700fa2812c352087285e39f4c7a311f31f83ae0",
+      "source_path": "registry/hanzo-devnet.json"
+    },
+    {
+      "family": "zoo",
+      "environment": "mainnet",
+      "network_id": 1,
+      "evm_chain_id": 200200,
+      "chain_id_32": "0x597bd8d7d122aa8c8995b724830ecad4a5820ebe89edf95bd592bf488f3a007a",
+      "genesis_block0_hash": "0x597bd8d7d122aa8c8995b724830ecad4a5820ebe89edf95bd592bf488f3a007a",
+      "genesis_state_root": "0xd5d9f1257354fef7b5d6b824e039462cb953e602a9588242133eecbd6be4581c",
+      "signing_domain": "lux:v1:zoo:mainnet:net1:evm200200",
+      "security_profile": {
+        "name": "StrictPQ",
+        "profile_id": 1,
+        "profile_hash_hex": "cf3f2cd7b54cfc2cb88b741f38514c58aef7f7184379c7ea454e16c3e54f7d5b04aaafd3817db676d96099e1c2e1fd1c"
+      },
+      "evm_genesis_sha256": "56fff2c614cfb4ccb897bb7deebca7ab7eee457c736ff3366de76867ab9d4839",
+      "source_path": "registry/zoo-mainnet.json"
+    },
+    {
+      "family": "zoo",
+      "environment": "testnet",
+      "network_id": 2,
+      "evm_chain_id": 200201,
+      "chain_id_32": "0x0652fb2fde1460544a5893e5eba5095ff566861cbc87fcb1c73be2b81d6d1979",
+      "genesis_block0_hash": "0x0652fb2fde1460544a5893e5eba5095ff566861cbc87fcb1c73be2b81d6d1979",
+      "genesis_state_root": "0x2d1cedac263020c5c56ef962f6abe0da1f5217bdc6468f8c9258a0ea23699e80",
+      "signing_domain": "lux:v1:zoo:testnet:net2:evm200201",
+      "security_profile": {
+        "name": "StrictPQ",
+        "profile_id": 1,
+        "profile_hash_hex": "cf3f2cd7b54cfc2cb88b741f38514c58aef7f7184379c7ea454e16c3e54f7d5b04aaafd3817db676d96099e1c2e1fd1c"
+      },
+      "evm_genesis_sha256": "ea4aa6c30e66438b6209242fb46dc2a13ffea4b892224ce6a14102327e159d7e",
+      "source_path": "registry/zoo-testnet.json"
+    },
+    {
+      "family": "zoo",
+      "environment": "devnet",
+      "network_id": 3,
+      "evm_chain_id": 200202,
+      "chain_id_32": "0x3835aaa878b8fcb7ff3115eedfdbe614f451d49d56b927b337ad1fb5c76a8796",
+      "genesis_block0_hash": "0x3835aaa878b8fcb7ff3115eedfdbe614f451d49d56b927b337ad1fb5c76a8796",
+      "genesis_state_root": "0xc3dcd6eeb95cb197762d4ac829c5dc25e863e8130006431822ef87904684fb84",
+      "signing_domain": "lux:v1:zoo:devnet:net3:evm200202",
+      "security_profile": {
+        "name": "StrictPQ",
+        "profile_id": 1,
+        "profile_hash_hex": "cf3f2cd7b54cfc2cb88b741f38514c58aef7f7184379c7ea454e16c3e54f7d5b04aaafd3817db676d96099e1c2e1fd1c"
+      },
+      "evm_genesis_sha256": "30d46c0f69ef116ab32ddc13155b7373995bf8ffaf380f00a826d7a668cfdf34",
+      "source_path": "registry/zoo-devnet.json"
+    }
+  ]
+}
