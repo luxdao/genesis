@@ -7,8 +7,8 @@ import (
 	"encoding/json"
 	"fmt"
 
-	"github.com/luxfi/constants"
-	"github.com/luxfi/ids"
+	"lux.network/constants"
+	"lux.network/ids"
 )
 
 // Config is the top-level genesis configuration

@@ -10,9 +10,9 @@ import (
 	"path/filepath"
 	"testing"
 
-	"github.com/luxfi/crypto/bls/signer/localsigner"
-	"github.com/luxfi/ids"
-	"github.com/luxfi/node/staking"
+	"lux.network/crypto/bls/signer/localsigner"
+	"lux.network/ids"
+	"lux.network/node/staking"
 )
 
 // TestGenerateAllArtifactsConsumable generates a devnet venue identity and

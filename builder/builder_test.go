@@ -9,10 +9,10 @@ import (
 
 	"github.com/stretchr/testify/require"
 
-	"github.com/luxfi/constants"
-	"github.com/luxfi/genesis/configs"
-	"github.com/luxfi/ids"
-	pgenesis "github.com/luxfi/proto/p/genesis"
+	"lux.network/constants"
+	"lux.network/genesis/configs"
+	"lux.network/ids"
+	pgenesis "lux.network/proto/p/genesis"
 )
 
 func TestGetStakingConfig(t *testing.T) {

@@ -23,7 +23,7 @@ import (
 	"os"
 	"path/filepath"
 
-	"github.com/luxfi/genesis/pkg/genesis"
+	"lux.network/genesis/pkg/genesis"
 )
 
 // Network ID constants (P-Chain)

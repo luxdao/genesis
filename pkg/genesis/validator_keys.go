@@ -11,10 +11,9 @@ import (
 	"path/filepath"
 	"strings"
 
-	"github.com/luxfi/address"
-	"github.com/luxfi/crypto"
-	"github.com/luxfi/crypto/secp256k1"
-	"github.com/luxfi/ids"
+	"lux.network/address"
+	"lux.network/crypto/secp256k1"
+	"lux.network/ids"
 )
 
 // Common allocation amounts
@@ -95,7 +94,7 @@ func ComputeValidatorKeyInfo(privKeyHex string) (ValidatorKeyInfo, error) {
 	}
 
 	// Get EVM address
-	evmPrivKey, err := crypto.ToECDSA(privKeyBytes)
+	evmPrivKey, err := toECDSA(privKeyBytes)
 	if err != nil {
 		return ValidatorKeyInfo{}, fmt.Errorf("invalid ECDSA key: %w", err)
 	}

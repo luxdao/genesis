@@ -59,20 +59,20 @@ import (
 	"strings"
 	"time"
 
-	luxbip32 "github.com/luxfi/go-bip32"
-	luxbip39 "github.com/luxfi/go-bip39"
+	luxbip32 "lux.network/go-bip32"
+	luxbip39 "lux.network/go-bip39"
 
-	"github.com/luxfi/crypto/secp256k1"
-	gethcommon "github.com/luxfi/geth/common"
-	gethtypes "github.com/luxfi/geth/core/types"
-	"github.com/luxfi/ids"
-	"github.com/luxfi/math/set"
-	"github.com/luxfi/node/utils/formatting/address"
-	"github.com/luxfi/node/vms/platformvm/txs"
-	"github.com/luxfi/node/wallet/network/primary"
-	"github.com/luxfi/sdk/info"
-	"github.com/luxfi/sdk/platformvm"
-	"github.com/luxfi/utxo/secp256k1fx"
+	"lux.network/crypto/secp256k1"
+	gethcommon "lux.network/geth/common"
+	gethtypes "lux.network/geth/core/types"
+	"lux.network/ids"
+	"lux.network/math/set"
+	"lux.network/node/utils/formatting/address"
+	"lux.network/node/vms/platformvm/txs"
+	"lux.network/node/wallet/network/primary"
+	"lux.network/sdk/info"
+	"lux.network/sdk/platformvm"
+	"lux.network/utxo/secp256k1fx"
 )
 
 // defaultEVMID is the canonical EVM VM ID present in the luxd node image's

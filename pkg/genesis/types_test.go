@@ -7,8 +7,8 @@ import (
 	"encoding/hex"
 	"testing"
 
-	"github.com/luxfi/address"
-	"github.com/luxfi/ids"
+	"lux.network/address"
+	"lux.network/ids"
 )
 
 func TestChainPrefixFormat_KnownVectors(t *testing.T) {

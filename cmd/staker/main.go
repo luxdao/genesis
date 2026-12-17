@@ -77,12 +77,12 @@ import (
 
 	"bytes"
 
-	"github.com/luxfi/crypto/bls"
-	"github.com/luxfi/crypto/bls/signer/localsigner"
-	"github.com/luxfi/crypto/mldsa"
-	luxbip39 "github.com/luxfi/go-bip39"
-	"github.com/luxfi/ids"
-	"github.com/luxfi/node/staking"
+	"lux.network/crypto/bls"
+	"lux.network/crypto/bls/signer/localsigner"
+	"lux.network/crypto/mldsa"
+	luxbip39 "lux.network/go-bip39"
+	"lux.network/ids"
+	"lux.network/node/staking"
 )
 
 // salt fixes this derivation for all time. Changing it changes every NodeID

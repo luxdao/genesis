@@ -6,7 +6,7 @@ package genesis
 import (
 	"testing"
 
-	"github.com/luxfi/constants"
+	"lux.network/constants"
 )
 
 // TestIsLightMnemonic_Exact pins constant-time equality with the

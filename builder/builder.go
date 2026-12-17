@@ -15,28 +15,28 @@ import (
 	"path"
 	"time"
 
-	"github.com/luxfi/address"
-	"github.com/luxfi/constants"
-	"github.com/luxfi/container/sampler"
-	"github.com/luxfi/formatting"
-	"github.com/luxfi/ids"
-	"github.com/luxfi/math/set"
-	pchainblock "github.com/luxfi/proto/p/block"
-	"github.com/luxfi/proto/p/genesis"
-	"github.com/luxfi/proto/p/reward"
-	"github.com/luxfi/proto/p/signer"
-	pchaintxs "github.com/luxfi/proto/p/txs"
-	"github.com/luxfi/proto/p/validators/fee"
-	"github.com/luxfi/proto/x/fxs"
-	xgenesis "github.com/luxfi/proto/x/genesis"
-	xchaintxs "github.com/luxfi/proto/x/txs"
-	protozapcodec "github.com/luxfi/proto/zap_codec"
-	"github.com/luxfi/utxo/nftfx"
-	"github.com/luxfi/utxo/propertyfx"
-	"github.com/luxfi/utxo/secp256k1fx"
-	"github.com/luxfi/vm/components/gas"
+	"lux.network/address"
+	"lux.network/constants"
+	"lux.network/container/sampler"
+	"lux.network/formatting"
+	"lux.network/ids"
+	"lux.network/math/set"
+	pchainblock "lux.network/proto/p/block"
+	"lux.network/proto/p/genesis"
+	"lux.network/proto/p/reward"
+	"lux.network/proto/p/signer"
+	pchaintxs "lux.network/proto/p/txs"
+	"lux.network/proto/p/validators/fee"
+	"lux.network/proto/x/fxs"
+	xgenesis "lux.network/proto/x/genesis"
+	xchaintxs "lux.network/proto/x/txs"
+	protozapcodec "lux.network/proto/zap_codec"
+	"lux.network/utxo/nftfx"
+	"lux.network/utxo/propertyfx"
+	"lux.network/utxo/secp256k1fx"
+	"lux.network/vm/components/gas"
 
-	genesiscfg "github.com/luxfi/genesis/pkg/genesis"
+	genesiscfg "lux.network/genesis/pkg/genesis"
 )
 
 var (
@@ -837,7 +837,7 @@ func Aliases(genesisBytes []byte) (map[string][]string, map[ids.ID][]string, err
 
 // pvmGenesisCodec constructs the ZAP-native proto/p genesis codec via
 // the canonical proto/zap_codec.NewPVMGenesis constructor. proto/p
-// carries no github.com/luxfi/codec import after the Wave 2A rip;
+// carries no lux.network/codec import after the Wave 2A rip;
 // genesis.New / Genesis.Bytes / genesis.Parse all require the
 // genesis-sized codec (math.MaxInt32 budget) because the PVM genesis
 // blob can be significantly larger than runtime txs — the full set of
@@ -869,7 +869,7 @@ func pvmGenesisCodec() (pchaintxs.Codec, error) {
 //
 // Mirrors sdk/wallet/chain/x/constants.go::newXVMParserCodecs — both
 // thread the same ZAP-native zapcodec backend. proto/x carries no
-// github.com/luxfi/codec import after the Wave 1A rip; the runtime
+// lux.network/codec import after the Wave 1A rip; the runtime
 // codec is 1 MiB-bounded and the genesis codec is math.MaxInt32-
 // bounded — both budgets are baked into NewXVMParser.
 //

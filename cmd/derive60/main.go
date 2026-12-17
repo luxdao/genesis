@@ -11,9 +11,9 @@ import (
 	"log"
 	"strings"
 
-	"github.com/luxfi/crypto"
-	bip32 "github.com/luxfi/go-bip32"
-	bip39 "github.com/luxfi/go-bip39"
+	"lux.network/crypto"
+	bip32 "lux.network/go-bip32"
+	bip39 "lux.network/go-bip39"
 )
 
 func main() {

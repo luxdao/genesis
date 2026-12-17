@@ -30,8 +30,8 @@ import (
 	"errors"
 	"fmt"
 
-	consensusconfig "github.com/luxfi/consensus/config"
-	"github.com/luxfi/genesis/pkg/genesis"
+	consensusconfig "lux.network/consensus/config"
+	"lux.network/genesis/pkg/genesis"
 )
 
 // Errors returned by ResolveProfile when the pin fails to resolve to a

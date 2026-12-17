@@ -4,7 +4,7 @@ import (
 	"fmt"
 	"os"
 
-	"github.com/luxfi/genesis/pkg/genesis"
+	"lux.network/genesis/pkg/genesis"
 )
 
 func main() {

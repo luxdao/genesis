@@ -3,7 +3,7 @@
 
 package genesis
 
-import "github.com/luxfi/constants"
+import "lux.network/constants"
 
 // Canonical network ID map — the only legal values for the primary
 // network ID. Anything else is "custom" and a bug.

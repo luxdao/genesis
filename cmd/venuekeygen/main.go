@@ -12,7 +12,7 @@
 // (this tool rolls NO crypto of its own):
 //
 //   - TLS staking cert+key (staker.crt / staker.key): P-256 ECDSA self-signed
-//     cert, via github.com/luxfi/node/staking.NewCertAndKeyBytes. PEM block
+//     cert, via lux.network/node/staking.NewCertAndKeyBytes. PEM block
 //     types "CERTIFICATE" / "PRIVATE KEY" (PKCS#8). This is what luxd loads
 //     from --staking-tls-cert-file / --staking-tls-key-file.
 //
@@ -78,10 +78,10 @@ import (
 	"os"
 	"path/filepath"
 
-	"github.com/luxfi/crypto/bls"
-	"github.com/luxfi/crypto/bls/signer/localsigner"
-	"github.com/luxfi/ids"
-	"github.com/luxfi/node/staking"
+	"lux.network/crypto/bls"
+	"lux.network/crypto/bls/signer/localsigner"
+	"lux.network/ids"
+	"lux.network/node/staking"
 )
 
 // PEM block types for the ML-DSA-65 strict-PQ identity. These MUST match

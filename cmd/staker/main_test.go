@@ -6,7 +6,7 @@ package main
 import (
 	"testing"
 
-	luxbip39 "github.com/luxfi/go-bip39"
+	luxbip39 "lux.network/go-bip39"
 )
 
 // A published test vector, never a real seed. Every expectation below is a

@@ -3,7 +3,7 @@
 
 package genesis
 
-import "github.com/luxfi/address"
+import "lux.network/address"
 
 // ChainPrefix is the bech32 chain prefix that prefixes the HRP-encoded
 // portion of a chain-scoped address. P-Chain UTXOs use "P", X-Chain UTXOs

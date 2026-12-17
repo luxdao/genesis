@@ -15,8 +15,8 @@ import (
 	"strings"
 	"time"
 
-	"github.com/luxfi/ids"
-	"github.com/luxfi/rpc"
+	"lux.network/ids"
+	"lux.network/rpc"
 )
 
 // GetAPIContext returns a context with a default timeout for API calls.

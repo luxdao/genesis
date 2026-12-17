@@ -9,10 +9,10 @@ import (
 
 	"github.com/stretchr/testify/require"
 
-	"github.com/luxfi/constants"
-	"github.com/luxfi/genesis/configs"
-	pgenesis "github.com/luxfi/proto/p/genesis"
-	xchaintxs "github.com/luxfi/proto/x/txs"
+	"lux.network/constants"
+	"lux.network/genesis/configs"
+	pgenesis "lux.network/proto/p/genesis"
+	xchaintxs "lux.network/proto/x/txs"
 )
 
 // TestWire_PVMGenesisRoundtrip pins the ZAP-native PVM genesis codec's
