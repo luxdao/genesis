@@ -1,13 +1,12 @@
 module lux.network/genesis/cmd
 
-go 1.26.8
+go 1.27.1
 
 // Tools-tier nested module. Imports the parent genesis module for
 // data types + the heavy luxfi/node SDK for wallet/tx-builder bits.
 // Kept SEPARATE so downstream consumers that only need genesis data
 // (luxd v1.23.x line, indexers, light clients) don't pull node into
 // their dep graph.
-
 
 // Local node fork for the P-only wallet fail-soft (FetchState now
 // degrades gracefully when the network has no X-Chain). Required for
@@ -80,7 +79,7 @@ require (
 	github.com/google/flatbuffers v25.12.19+incompatible // indirect
 	github.com/google/go-cmp v0.7.0 // indirect
 	github.com/google/renameio/v2 v2.0.2 // indirect
-	github.com/google/uuid v1.6.0 // indirect
+	github.com/google/uuid v1.6.1-0.20241114170450-2d3c2a9cc518 // indirect
 	github.com/gorilla/rpc v1.2.1 // indirect
 	github.com/gorilla/websocket v1.5.4-0.20250319132907-e064f32e3674 // indirect
 	github.com/grandcat/zeroconf v1.0.0 // indirect
@@ -153,4 +152,5 @@ require (
 	google.golang.org/protobuf v1.36.12 // indirect
 	gopkg.in/natefinch/lumberjack.v2 v2.2.1 // indirect
 	gopkg.in/yaml.v3 v3.0.1 // indirect
+	lux.network/genesis v1.16.28-0.20261217234006-2b6bbef66c2f // indirect
 )
